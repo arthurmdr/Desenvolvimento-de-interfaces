@@ -1,0 +1,164 @@
+/* ========== 1. VARIÁVEIS DE COR ========== */
+:root {
+  --azul-principal: #2f80ed;
+  --azul-escuro: #1b5fc1;
+  --azul-claro: #eaf3ff;
+  --branco: #ffffff;
+  --texto: #2c3e50;
+  --cinza-borda: #d6e2f1;
+}
+
+/* ========== 2. FUNDO DA PÁGINA ========== */
+html {
+  min-height: 100%;
+  background: linear-gradient(135deg, var(--azul-claro) 0%, var(--branco) 60%);
+}
+
+/* ========== 3. CARTÃO DE LOGIN ========== */
+body {
+  box-sizing: border-box;
+  max-width: 400px;
+  margin: 8vh auto;
+  padding: 40px 35px;
+  background-color: var(--branco);
+  border-top: 6px solid var(--azul-principal);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(47, 128, 237, 0.15);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--texto);
+}
+
+/* ========== 4. TÍTULO ========== */
+a h2 {
+  margin: 0 0 30px;
+  text-align: center;
+  font-size: 28px;
+  color: var(--azul-principal);
+}
+
+a h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  margin: 10px auto 0;
+  background-color: var(--azul-principal);
+  border-radius: 2px;
+}
+
+/* ========== 5. RÓTULOS (LABELS) ========== */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+label span {
+  color: #e74c3c;
+}
+
+/* ========== 6. CAMPOS DE TEXTO ========== */
+br {
+  display: none;
+}
+
+input[type="text"] {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 12px 14px;
+  font-size: 15px;
+  color: var(--texto);
+  background-color: var(--branco);
+  border: 1.5px solid var(--cinza-borda);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="text"]::placeholder {
+  color: #9db1c9;
+}
+
+input[type="text"]:focus {
+  border-color: var(--azul-principal);
+  box-shadow: 0 0 0 3px rgba(47, 128, 237, 0.18);
+}
+
+/* ========== 7. CHECKBOX "LEMBRAR SENHA" ========== */
+div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+div label {
+  margin: 0;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--azul-principal);
+  cursor: pointer;
+}
+
+/* ========== 8. BOTÃO ENTRAR (CENTRALIZADO) ========== */
+.btn-primary-entrar {
+  display: block;
+  width: 60%;
+  margin: 0 auto 25px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--branco);
+  background-color: var(--azul-principal);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-primary-entrar:hover {
+  background-color: var(--azul-escuro);
+}
+
+.btn-primary-entrar:active {
+  transform: scale(0.97);
+}
+
+/* ========== 9. LINKS ========== */
+.link {
+  display: block;
+  margin-bottom: 12px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--azul-principal);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.link:hover {
+  color: var(--azul-escuro);
+  text-decoration: underline;
+}
+
+/* ========== 10. RESPONSIVO (CELULAR) ========== */
+@media (max-width: 480px) {
+  body {
+    margin: 0;
+    max-width: 100%;
+    min-height: 100vh;
+    border-radius: 0;
+    padding: 30px 20px;
+  }
+
+  .btn-primary-entrar {
+    width: 100%;
+  }
+}
