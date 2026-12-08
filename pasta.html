@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Login</title>
+    <link rel ="stylesheet" href="tela.css">
+</head>
+<a>
+    <h2>Login
+
+    </h2>
+
+</a>
+
+<body>
+    <label for="cpf"> CPF<span>*</span></label><br>
+    <input type="text" Id="cpf" name="cpf" required placeholder="Digite seu CPF"> <br>
+    <label for="senha"> Senha<span>*</span></label><br>
+    <input type="text" Id="senha" name="senha" required placeholder="Digite sua Senha">
+    <div>
+        <input type="checkbox" id = "lembrar" name = lembrar> 
+        <label for="lembrar">Lembrar senha</label>
+    </div>
+    <script src="script.js"></script>
+    <script>
+        chamarVariavel(nome, x);
+        console.log(nome)
+    </script>
+<button type = "submit" class = "btn-primary-entrar" onclick="validarLogin()">Entrar</button> <br>
+<button type="button" onclick="limparCampos()">Limpar campos</button>
+<a href="esqueceusenha.html" class = "link">Esqueceu a Senha</a><br>
+<a href="cadastro.html" class = "link">Não possui conta? Clique aqui para fazer Cadastro</a>
+</body>
+
+</html>
